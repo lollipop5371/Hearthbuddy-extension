@@ -530,7 +530,7 @@ namespace Monitor
                     ((hour / 24).ToString() + "天" + (hour % 24).ToString() + "小时");
 
                 TimeSpan ts1 = (DateTime.Now - new DateTime(2025, 11, 5, 0, 0, 0, 0));
-                TimeSpan ts2 = (new DateTime(2026, 2, 4, 0, 0, 0, 0) - DateTime.Now);
+                TimeSpan ts2 = (new DateTime(2026, 3, 4, 0, 0, 0, 0) - DateTime.Now);
                 MonitorSettings.Instance.PassportEnd = "11.5-3.4 已过" +
                     ts1.Days.ToString() + "天" +
                     ts1.Hours.ToString() + "小时" +
