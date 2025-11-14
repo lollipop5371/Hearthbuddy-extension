@@ -8361,8 +8361,8 @@ namespace HREngine.Bots
 			/// <para>随从 猎人 费用：0 攻击力：6 生命值：2</para>
 			/// <para>Icesnarl the Mighty</para>
 			/// <para>冰嚎，强力猛狼</para>
-			/// <para>[x]After a friendly minionkills an enemy, gain+2 Health permanently.</para>
-			/// <para>在一个友方随从消灭敌人后，永久获得+2生命值。</para>
+			/// <para>[x]After a friendly minionkills an enemy, gain+3 Health permanently.</para>
+			/// <para>在一个友方随从消灭敌人后，永久获得+3生命值。</para>
 			/// </summary>
 			冰嚎强力猛狼,
 			/// <summary>
@@ -8377,8 +8377,8 @@ namespace HREngine.Bots
 			/// <para>随从 猎人 费用：0 攻击力：12 生命值：4</para>
 			/// <para>Icesnarl the Mighty</para>
 			/// <para>冰嚎，强力猛狼</para>
-			/// <para>[x]After a friendly minionkills an enemy, gain+4 Health permanently.</para>
-			/// <para>在一个友方随从消灭敌人后，永久获得+4生命值。</para>
+			/// <para>[x]After a friendly minionkills an enemy, gain+6 Health permanently.</para>
+			/// <para>在一个友方随从消灭敌人后，永久获得+6生命值。</para>
 			/// </summary>
 			冰嚎强力猛狼_BG20_HERO_100_Buddy_G,
 			/// <summary>
@@ -10510,19 +10510,19 @@ namespace HREngine.Bots
 			/// </summary>
 			皇室禁令,
 			/// <summary>
-			/// <para>随从 萨满祭司 费用：0 攻击力：10 生命值：5</para>
+			/// <para>随从 萨满祭司 费用：0 攻击力：9 生命值：6</para>
 			/// <para>Young Murk-Eye</para>
 			/// <para>小瞎眼</para>
-			/// <para>[x]At the end of your turn,trigger the <b>Battlecries</b> ofadjacent Murlocs.</para>
-			/// <para>在你的回合结束时，触发相邻鱼人的<b>战吼</b>。</para>
+			/// <para>[x]At the end of your turn,trigger the <b>Battlecry</b> ofan adjacent minion.</para>
+			/// <para>在你的回合结束时，触发一个相邻随从的<b>战吼</b>。</para>
 			/// </summary>
 			小瞎眼,
 			/// <summary>
-			/// <para>随从 萨满祭司 费用：0 攻击力：20 生命值：10</para>
+			/// <para>随从 萨满祭司 费用：0 攻击力：18 生命值：12</para>
 			/// <para>Young Murk-Eye</para>
 			/// <para>小瞎眼</para>
-			/// <para>[x]At the end of your turn,trigger the <b>Battlecries</b> of__adjacent Murlocs twice.</para>
-			/// <para>在你的回合结束时，触发相邻鱼人的<b>战吼</b>，触发两次。</para>
+			/// <para>[x]At the end of your turn,trigger the <b>Battlecries</b> ofadjacent minions.</para>
+			/// <para>在你的回合结束时，触发相邻随从的<b>战吼</b>。</para>
 			/// </summary>
 			小瞎眼_BG22_403_G,
 			/// <summary>
@@ -13902,7 +13902,7 @@ namespace HREngine.Bots
 			/// </summary>
 			蛛魔之王阿努巴拉克_BG25_007_G,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：4 生命值：1</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：3 生命值：1</para>
 			/// <para>Eternal Knight</para>
 			/// <para>永恒骑士</para>
 			/// <para>[x]Has +{0}/+{1} for each friendlyEternal Knight that died this__game <i>(wherever this is)</i>.</para>
@@ -13918,7 +13918,7 @@ namespace HREngine.Bots
 			/// </summary>
 			永恒军团,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：8 生命值：2</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：6 生命值：2</para>
 			/// <para>Eternal Knight</para>
 			/// <para>永恒骑士</para>
 			/// <para>[x]Has +{0}/+{1} for each friendlyEternal Knight that died this__game <i>(wherever this is)</i>.</para>
@@ -14190,7 +14190,7 @@ namespace HREngine.Bots
 			/// </summary>
 			猎杀采集者,
 			/// <summary>
-			/// <para>随从 牧师 费用：0 攻击力：4 生命值：2</para>
+			/// <para>随从 牧师 费用：0 攻击力：3 生命值：2</para>
 			/// <para>Peggy Sturdybone</para>
 			/// <para>佩吉·斯特迪伯</para>
 			/// <para>[x]Whenever a card is added toyour hand, give anotherfriendly Pirate +1/+1.</para>
@@ -14198,7 +14198,7 @@ namespace HREngine.Bots
 			/// </summary>
 			佩吉斯特迪伯,
 			/// <summary>
-			/// <para>随从 牧师 费用：0 攻击力：8 生命值：4</para>
+			/// <para>随从 牧师 费用：0 攻击力：6 生命值：4</para>
 			/// <para>Peggy Sturdybone</para>
 			/// <para>佩吉·斯特迪伯</para>
 			/// <para>[x]Whenever a card is added toyour hand, give anotherfriendly Pirate +2/+2.</para>
@@ -18217,8 +18217,8 @@ namespace HREngine.Bots
 			/// <para>英雄技能 中立 费用：0</para>
 			/// <para>Choose Your Champion</para>
 			/// <para>挑选勇士</para>
-			/// <para>[x]<b><b>Passive</b>.</b> At the start of thegame, <b>Discover</b> a Tier 7minion to get after you__spend 60 Gold. <i>({0} left!)</i>@[x]<b><b>Passive</b>.</b> At the start of thegame, <b>Discover</b> a Tier 7minion to get after you__spend 60 Gold. <i>(Done!)</i></para>
-			/// <para><b><b>被动</b></b>对战开始时，<b>发现</b>一个等级7的随从，在你花掉60枚铸币后才可使用。<i>（还剩{0}枚！）</i>@<b><b>被动</b></b>对战开始时，<b>发现</b>一个等级7的随从，在你花掉60枚铸币后才可使用。<i>（已完成！）</i></para>
+			/// <para>[x]<b><b>Passive</b>.</b> At the start of thegame, <b>Discover</b> a Tier 7minion to get after you__spend 55 Gold. <i>({0} left!)</i>@[x]<b><b>Passive</b>.</b> At the start of thegame, <b>Discover</b> a Tier 7minion to get after you__spend 55 Gold. <i>(Done!)</i></para>
+			/// <para><b><b>被动</b></b>对战开始时，<b>发现</b>一个等级7的随从，在你花掉55枚铸币后才可使用。<i>（还剩{0}枚！）</i>@<b><b>被动</b></b>对战开始时，<b>发现</b>一个等级7的随从，在你花掉55枚铸币后才可使用。<i>（已完成！）</i></para>
 			/// </summary>
 			挑选勇士,
 			/// <summary>
@@ -21638,19 +21638,19 @@ namespace HREngine.Bots
 			/// </summary>
 			抛光玻璃_BG30_128t2,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：5 生命值：10</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：6 生命值：10</para>
 			/// <para>Catacomb Crasher</para>
 			/// <para>古墓捣蛋鬼</para>
-			/// <para>Whenever you would summona minion that doesn't fit in your warband, give your minions +1/+1 permanently.</para>
-			/// <para>每当你即将召唤随从且你的战队放不下时，使你的随从永久获得+1/+1。</para>
+			/// <para>[x]Whenever you would summona minion that doesn't fit in yourwarband, give your minions+{0}/+{1} permanently.</para>
+			/// <para>每当你即将召唤随从且你的战队放不下时，使你的随从永久获得+{0}/+{1}。</para>
 			/// </summary>
 			古墓捣蛋鬼,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：10 生命值：20</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：12 生命值：20</para>
 			/// <para>Catacomb Crasher</para>
 			/// <para>古墓捣蛋鬼</para>
-			/// <para>Whenever you would summona minion that doesn't fit in your warband, give your minions +2/+2 permanently.</para>
-			/// <para>每当你即将召唤随从且你的战队放不下时，使你的随从永久获得+2/+2。</para>
+			/// <para>[x]Whenever you would summona minion that doesn't fit in yourwarband, give your minions+{0}/+{1} permanently.</para>
+			/// <para>每当你即将召唤随从且你的战队放不下时，使你的随从永久获得+{0}/+{1}。</para>
 			/// </summary>
 			古墓捣蛋鬼_BG30_129_G,
 			/// <summary>
@@ -25305,7 +25305,7 @@ namespace HREngine.Bots
 			/// <para>随从 圣骑士 费用：0 攻击力：4 生命值：12</para>
 			/// <para>Carrier</para>
 			/// <para>航母</para>
-			/// <para>[x]<b>Avenge (4):</b> Summon a {1}/{1}Interceptor. Then improvethis permanently.</para>
+			/// <para>[x]<b>Avenge (4):</b> Summon a{1}/{1} Interceptor.Then improve thispermanently.</para>
 			/// <para><b>复仇（4）：</b>召唤一架{1}/{1}的拦截机。然后永久提升此效果。</para>
 			/// </summary>
 			航母,
@@ -25313,7 +25313,7 @@ namespace HREngine.Bots
 			/// <para>随从 圣骑士 费用：0 攻击力：8 生命值：24</para>
 			/// <para>Carrier</para>
 			/// <para>航母</para>
-			/// <para>[x]<b>Avenge (4):</b> Summon a {1}/{1}Interceptor. Then improvethis permanently.</para>
+			/// <para>[x]<b>Avenge (4):</b> Summon a{1}/{1} Interceptor.Then improve thispermanently.</para>
 			/// <para><b>复仇（4）：</b>召唤一架{1}/{1}的拦截机。然后永久提升此效果。</para>
 			/// </summary>
 			航母_BG31_HERO_802pt1_G,
@@ -25446,7 +25446,7 @@ namespace HREngine.Bots
 			/// </summary>
 			断裂突变,
 			/// <summary>
-			/// <para>英雄技能 中立 费用：6</para>
+			/// <para>英雄技能 中立 费用：7</para>
 			/// <para>Spawning Pool</para>
 			/// <para>孵化池</para>
 			/// <para>[x]Unlock Tier 2 Zerg.Costs (1) less each turn.<b>Passive:</b> Start the gamewith a 2/2 Larva.</para>
@@ -25454,7 +25454,7 @@ namespace HREngine.Bots
 			/// </summary>
 			孵化池,
 			/// <summary>
-			/// <para>英雄技能 中立 费用：8</para>
+			/// <para>英雄技能 中立 费用：9</para>
 			/// <para>Evolution Chamber</para>
 			/// <para>进化腔</para>
 			/// <para>[x]Unlock Tier 3 Zerg.Costs (1) less each turn.<b>Passive:</b> Your Zerg canmorph into Tier 2 Zerg.</para>
@@ -25585,16 +25585,16 @@ namespace HREngine.Bots
 			/// <para>随从 中立 费用：0 攻击力：2 生命值：2</para>
 			/// <para>Mutalisk</para>
 			/// <para>异龙</para>
-			/// <para>[x]After a friendly minionkills an enemy, gain+1 Attack permanently.<i>(Morphs each turn!)</i>@[x]After a friendly minionkills an enemy, gain+1 Attack permanently.</para>
-			/// <para>在一个友方随从消灭敌人后，永久获得+1攻击力。<i>（每回合变异！）</i>@在一个友方随从消灭敌人后，永久获得+1攻击力。</para>
+			/// <para>[x]After a friendly minionkills an enemy, gain+3 Attack permanently.<i>(Morphs each turn!)</i>@[x]After a friendly minionkills an enemy, gain+3 Attack permanently.</para>
+			/// <para>在一个友方随从消灭敌人后，永久获得+3攻击力。<i>（每回合变异！）</i>@在一个友方随从消灭敌人后，永久获得+3攻击力。</para>
 			/// </summary>
 			异龙,
 			/// <summary>
 			/// <para>随从 中立 费用：0 攻击力：4 生命值：4</para>
 			/// <para>Mutalisk</para>
 			/// <para>异龙</para>
-			/// <para>[x]After a friendly minionkills an enemy, gain+2 Attack permanently.<i>(Morphs each turn!)</i>@[x]After a friendly minionkills an enemy, gain+2 Attack permanently.</para>
-			/// <para>在一个友方随从消灭敌人后，永久获得+2攻击力。<i>（每回合变异！）</i>@在一个友方随从消灭敌人后，永久获得+2攻击力。</para>
+			/// <para>[x]After a friendly minionkills an enemy, gain+6 Attack permanently.<i>(Morphs each turn!)</i>@[x]After a friendly minionkills an enemy, gain+6 Attack permanently.</para>
+			/// <para>在一个友方随从消灭敌人后，永久获得+6攻击力。<i>（每回合变异！）</i>@在一个友方随从消灭敌人后，永久获得+6攻击力。</para>
 			/// </summary>
 			异龙_BG31_HERO_811t6_G,
 			/// <summary>
@@ -26062,7 +26062,7 @@ namespace HREngine.Bots
 			/// </summary>
 			德鲁斯特堕落屠夫_BG32_324_G,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：2 生命值：8</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：3 生命值：9</para>
 			/// <para>Noisul of the Many Faces</para>
 			/// <para>千面恶兽诺伊祖</para>
 			/// <para>[x]Whenever you summon anUndead, give all yourUndead +{0}/+{1}permanently.</para>
@@ -26070,7 +26070,7 @@ namespace HREngine.Bots
 			/// </summary>
 			千面恶兽诺伊祖,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：4 生命值：16</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：6 生命值：18</para>
 			/// <para>Noisul of the Many Faces</para>
 			/// <para>千面恶兽诺伊祖</para>
 			/// <para>[x]Whenever you summon anUndead, give all yourUndead +{0}/+{1}permanently.</para>
@@ -26470,19 +26470,19 @@ namespace HREngine.Bots
 			/// </summary>
 			邪火咒龙_BG32_821_G,
 			/// <summary>
-			/// <para>随从 战士 费用：0 攻击力：8 生命值：5</para>
+			/// <para>随从 战士 费用：0 攻击力：9 生命值：6</para>
 			/// <para>Fire-forged Evoker</para>
 			/// <para>火铸唤魔师</para>
-			/// <para>[x]<b>Start of Combat:</b> Give yourother Dragons +{0}/+{1}.After you cast a Tavernspell, improve this.</para>
-			/// <para><b>战斗开始时：</b>使你的其他龙获得+{0}/+{1}。在你施放一个酒馆法术后，提升此效果。</para>
+			/// <para>[x]<b>Start of Combat:</b> Give your Dragons +{0}/+{1}.After you cast a Tavernspell, improve this.</para>
+			/// <para><b>战斗开始时：</b>使你的龙获得+{0}/+{1}。在你施放一个酒馆法术后，提升此效果。</para>
 			/// </summary>
 			火铸唤魔师,
 			/// <summary>
-			/// <para>随从 战士 费用：0 攻击力：16 生命值：10</para>
+			/// <para>随从 战士 费用：0 攻击力：18 生命值：12</para>
 			/// <para>Fire-forged Evoker</para>
 			/// <para>火铸唤魔师</para>
-			/// <para>[x]<b>Start of Combat:</b> Give yourother Dragons +{0}/+{1}.After you cast a Tavernspell, improve this.</para>
-			/// <para><b>战斗开始时：</b>使你的其他龙获得+{0}/+{1}。在你施放一个酒馆法术后，提升此效果。</para>
+			/// <para>[x]<b>Start of Combat:</b> Give your Dragons +{0}/+{1}.After you cast a Tavernspell, improve this.</para>
+			/// <para><b>战斗开始时：</b>使你的龙获得+{0}/+{1}。在你施放一个酒馆法术后，提升此效果。</para>
 			/// </summary>
 			火铸唤魔师_BG32_822_G,
 			/// <summary>
@@ -26598,19 +26598,19 @@ namespace HREngine.Bots
 			/// </summary>
 			库斯卡工兵_BG32_836_G,
 			/// <summary>
-			/// <para>随从 恶魔猎手 费用：0 攻击力：3 生命值：8</para>
-			/// <para>Fauna Whisperer</para>
-			/// <para>动物低语者</para>
-			/// <para>[x]At the end of your turn, castNatural Blessing on theminion to the left of this.</para>
-			/// <para>在你的回合结束时，对本随从左边的随从施放自然祝福。</para>
-			/// </summary>
-			动物低语者,
-			/// <summary>
-			/// <para>随从 恶魔猎手 费用：0 攻击力：6 生命值：16</para>
+			/// <para>随从 恶魔猎手 费用：0 攻击力：4 生命值：9</para>
 			/// <para>Fauna Whisperer</para>
 			/// <para>动物低语者</para>
 			/// <para>[x]At the end of your turn,cast Natural Blessing onadjacent minions.</para>
 			/// <para>在你的回合结束时，对相邻的随从施放自然祝福。</para>
+			/// </summary>
+			动物低语者,
+			/// <summary>
+			/// <para>随从 恶魔猎手 费用：0 攻击力：8 生命值：18</para>
+			/// <para>Fauna Whisperer</para>
+			/// <para>动物低语者</para>
+			/// <para>[x]At the end of your turn,cast Natural Blessing on__adjacent minions twice.</para>
+			/// <para>在你的回合结束时，对相邻的随从施放自然祝福，触发两次。</para>
 			/// </summary>
 			动物低语者_BG32_837_G,
 			/// <summary>
@@ -27374,7 +27374,7 @@ namespace HREngine.Bots
 			/// </summary>
 			骑乘,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：3 生命值：8</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：2 生命值：8</para>
 			/// <para>Oranomonos, the Wilted</para>
 			/// <para>“凋零之枝”奥拉诺莫诺斯</para>
 			/// <para>[x]After a friendly minion is<b>Reborn</b>, your Undead have+{0} Attack this game<i>(wherever they are)</i>.</para>
@@ -27382,7 +27382,7 @@ namespace HREngine.Bots
 			/// </summary>
 			凋零之枝奥拉诺莫诺斯,
 			/// <summary>
-			/// <para>随从 巫妖王 费用：0 攻击力：6 生命值：16</para>
+			/// <para>随从 巫妖王 费用：0 攻击力：4 生命值：16</para>
 			/// <para>Oranomonos, the Wilted</para>
 			/// <para>“凋零之枝”奥拉诺莫诺斯</para>
 			/// <para>[x]After a friendly minion is<b>Reborn</b>, your Undead have+{0} Attack this game<i>(wherever they are)</i>.</para>
@@ -27478,7 +27478,7 @@ namespace HREngine.Bots
 			/// </summary>
 			糕点商贩_BG33_153_G,
 			/// <summary>
-			/// <para>随从 术士 费用：0 攻击力：5 生命值：5</para>
+			/// <para>随从 术士 费用：0 攻击力：5 生命值：6</para>
 			/// <para>Lord of the Ruins</para>
 			/// <para>废墟领主</para>
 			/// <para>After a friendly Demon deals damage, give friendly minions other than it +{0}/+{1}.</para>
@@ -27486,7 +27486,7 @@ namespace HREngine.Bots
 			/// </summary>
 			废墟领主,
 			/// <summary>
-			/// <para>随从 术士 费用：0 攻击力：10 生命值：10</para>
+			/// <para>随从 术士 费用：0 攻击力：10 生命值：12</para>
 			/// <para>Lord of the Ruins</para>
 			/// <para>废墟领主</para>
 			/// <para>After a friendly Demon deals damage, give friendly minions other than it +{0}/+{1}.</para>
@@ -28262,7 +28262,7 @@ namespace HREngine.Bots
 			/// </summary>
 			迅猛龙的复仇,
 			/// <summary>
-			/// <para>随从 牧师 费用：0 攻击力：2 生命值：2</para>
+			/// <para>随从 牧师 费用：0 攻击力：5 生命值：5</para>
 			/// <para>Lost City Looter</para>
 			/// <para>失落之城掠夺者</para>
 			/// <para>[x]<b>Taunt</b>At the end of your turn,get a random <b>Bounty</b>.</para>
@@ -28270,7 +28270,7 @@ namespace HREngine.Bots
 			/// </summary>
 			失落之城掠夺者,
 			/// <summary>
-			/// <para>随从 牧师 费用：0 攻击力：4 生命值：4</para>
+			/// <para>随从 牧师 费用：0 攻击力：10 生命值：10</para>
 			/// <para>Lost City Looter</para>
 			/// <para>失落之城掠夺者</para>
 			/// <para>[x]<b>Taunt</b>_At the end of your turn,___get 2 random <b>Bounties</b>.</para>
@@ -28742,7 +28742,7 @@ namespace HREngine.Bots
 			/// </summary>
 			原始,
 			/// <summary>
-			/// <para>随从 萨满祭司 费用：0 攻击力：3 生命值：1</para>
+			/// <para>随从 萨满祭司 费用：0 攻击力：1 生命值：1</para>
 			/// <para>Coldlight Diver</para>
 			/// <para>寒光潜水鱼人</para>
 			/// <para><b>Battlecry and Deathrattle:</b> Get a random Tier 1 Tavern spell.</para>
@@ -28750,7 +28750,7 @@ namespace HREngine.Bots
 			/// </summary>
 			寒光潜水鱼人,
 			/// <summary>
-			/// <para>随从 萨满祭司 费用：0 攻击力：6 生命值：2</para>
+			/// <para>随从 萨满祭司 费用：0 攻击力：2 生命值：2</para>
 			/// <para>Coldlight Diver</para>
 			/// <para>寒光潜水鱼人</para>
 			/// <para><b>Battlecry and Deathrattle:</b> Get two random Tier 1 Tavern spells.</para>
@@ -31582,7 +31582,7 @@ namespace HREngine.Bots
 			/// </summary>
 			野性呼唤_BGS_017e,
 			/// <summary>
-			/// <para>随从 猎人 费用：0 攻击力：5 生命值：5</para>
+			/// <para>随从 猎人 费用：0 攻击力：6 生命值：6</para>
 			/// <para>Goldrinn, the Great Wolf</para>
 			/// <para>巨狼戈德林</para>
 			/// <para><b>Deathrattle:</b> For the rest of this combat, your Beasts have +{0}/+{1}.</para>
@@ -45174,7 +45174,7 @@ namespace HREngine.Bots
 			/// </summary>
 			骸骨巨龙,
 			/// <summary>
-			/// <para>随从 恶魔猎手 费用：1 攻击力：1 生命值：3</para>
+			/// <para>随从 恶魔猎手 费用：1 攻击力：1 生命值：2</para>
 			/// <para>Battlefiend</para>
 			/// <para>战斗邪犬</para>
 			/// <para>After your hero attacks, gain +1 Attack.</para>
@@ -49590,7 +49590,7 @@ namespace HREngine.Bots
 			/// </summary>
 			女伯爵莉亚德琳_CORE_BT_334,
 			/// <summary>
-			/// <para>随从 恶魔猎手 费用：1 攻击力：1 生命值：3</para>
+			/// <para>随从 恶魔猎手 费用：1 攻击力：1 生命值：2</para>
 			/// <para>Battlefiend</para>
 			/// <para>战斗邪犬</para>
 			/// <para>After your hero attacks, gain +1 Attack.</para>
@@ -76014,7 +76014,7 @@ namespace HREngine.Bots
 			/// </summary>
 			血液分流,
 			/// <summary>
-			/// <para>法术 巫妖王 费用：4</para>
+			/// <para>法术 巫妖王 费用：5</para>
 			/// <para>Sanguine Infestation</para>
 			/// <para>血虫感染</para>
 			/// <para>Draw 2 cards.Summon two 0/2 Leeches.</para>
@@ -76657,8 +76657,8 @@ namespace HREngine.Bots
 			/// <para>随从 中立 费用：5 攻击力：5 生命值：5</para>
 			/// <para>Ancient of Yore</para>
 			/// <para>昔时古树</para>
-			/// <para>[x]<b>Dormant</b> for 2 turns.While <b>Dormant</b>, gain 5Armor and draw a card atthe end of your turn.</para>
-			/// <para><b>休眠</b>2回合。<b>休眠</b>状态下，在你的回合结束时，获得5点护甲值并抽一张牌。</para>
+			/// <para>[x]<b>Dormant</b> for 2 turns.While <b>Dormant</b>, gain 3Armor and draw a card atthe end of your turn.</para>
+			/// <para><b>休眠</b>2回合。<b>休眠</b>状态下，在你的回合结束时，获得3点护甲值并抽一张牌。</para>
 			/// </summary>
 			昔时古树,
 			/// <summary>
@@ -76673,7 +76673,7 @@ namespace HREngine.Bots
 			/// <para>附魔 中立 费用：0</para>
 			/// <para>Ancient Draw</para>
 			/// <para></para>
-			/// <para>Draw card while dormant</para>
+			/// <para>Draw card and gain Armor while dormant</para>
 			/// <para></para>
 			/// </summary>
 			_EDR_979e2,
@@ -80758,11 +80758,11 @@ namespace HREngine.Bots
 			/// </summary>
 			智慧祝福_EX1_363e2,
 			/// <summary>
-			/// <para>法术 圣骑士 费用：5</para>
+			/// <para>法术 圣骑士 费用：3</para>
 			/// <para>Holy Wrath</para>
 			/// <para>神圣愤怒</para>
-			/// <para>Draw a card and deal_damage equal to_its Cost.</para>
-			/// <para>抽一张牌，并造成等同于其法力值消耗的伤害。</para>
+			/// <para>Draw a card and deal damage equal to its Cost to a minion.</para>
+			/// <para>抽一张牌，并对一个随从造成等同于该牌法力值消耗的伤害。</para>
 			/// </summary>
 			神圣愤怒,
 			/// <summary>
@@ -84406,11 +84406,11 @@ namespace HREngine.Bots
 			/// </summary>
 			丁达尔迅贤,
 			/// <summary>
-			/// <para>随从 中立 费用：9 攻击力：7 生命值：7</para>
+			/// <para>随从 中立 费用：10 攻击力：7 生命值：7</para>
 			/// <para>Fyrakk the Blazing</para>
 			/// <para>火光之龙菲莱克</para>
-			/// <para>[x]<b>Immune</b> to Fire spells.<b>Battlecry:</b> Cast 20 Manaworth of Fire spells atrandom enemies.</para>
-			/// <para><b>免疫</b>火焰法术。<b>战吼：</b>随机对敌人施放消耗总计20点法力值的火焰法术。</para>
+			/// <para>[x]<b>Immune</b> to Fire spells.<b>Battlecry:</b> Cast 15 Manaworth of Fire spells atrandom enemies.</para>
+			/// <para><b>免疫</b>火焰法术。<b>战吼：</b>随机对敌人施放消耗总计15点法力值的火焰法术。</para>
 			/// </summary>
 			火光之龙菲莱克,
 			/// <summary>
@@ -84985,8 +84985,8 @@ namespace HREngine.Bots
 			/// <para>随从 中立 费用：5 攻击力：4 生命值：5</para>
 			/// <para>Arkonite Defense Crystal</para>
 			/// <para>阿肯尼特防护水晶</para>
-			/// <para><b>Taunt</b><b>Deathrattle:</b> Gain 4 Armor. <b>Starship Piece</b></para>
-			/// <para><b>嘲讽</b>。<b>亡语：</b>获得4点护甲值。<b>星舰组件</b></para>
+			/// <para><b>Deathrattle:</b> Gain 4 Armor. <b>Starship Piece</b></para>
+			/// <para><b>亡语：</b>获得4点护甲值。<b>星舰组件</b></para>
 			/// </summary>
 			阿肯尼特防护水晶,
 			/// <summary>
@@ -85017,8 +85017,8 @@ namespace HREngine.Bots
 			/// <para>附魔 中立 费用：0</para>
 			/// <para>Arkonite Defense Crystal</para>
 			/// <para>阿肯尼特防护水晶</para>
-			/// <para><b>Taunt</b>. <b>Deathrattle:</b> Gain 4 Armor.</para>
-			/// <para><b>嘲讽</b>。<b>亡语：</b>获得4点护甲值。</para>
+			/// <para><b>Deathrattle:</b> Gain 4 Armor.</para>
+			/// <para><b>亡语：</b>获得4点护甲值。</para>
 			/// </summary>
 			阿肯尼特防护水晶_GDB_100e,
 			/// <summary>
@@ -104294,7 +104294,7 @@ namespace HREngine.Bots
 			/// </summary>
 			白银之力,
 			/// <summary>
-			/// <para>随从 术士 费用：1 攻击力：1 生命值：3</para>
+			/// <para>随从 术士 费用：2 攻击力：1 生命值：3</para>
 			/// <para>Malchezaar's Imp</para>
 			/// <para>玛克扎尔的小鬼</para>
 			/// <para>Whenever you discard a card, draw a card.</para>
@@ -190150,7 +190150,7 @@ namespace HREngine.Bots
 			/// </summary>
 			飞蛇_SC_018,
 			/// <summary>
-			/// <para>地标 术士 费用：3</para>
+			/// <para>地标 术士 费用：4</para>
 			/// <para>Ultralisk Cavern</para>
 			/// <para>雷兽窟</para>
 			/// <para>[x]Deal 1 damageto all enemies.<b>Deathrattle:</b> Summon an8/8 Ultralisk with <b>Rush</b>.</para>
@@ -208369,16 +208369,16 @@ namespace HREngine.Bots
 			/// <para>随从 无效的 费用：0 攻击力：4 生命值：4</para>
 			/// <para>Elementium Squirrel Bomb</para>
 			/// <para>源质松鼠炸弹</para>
-			/// <para>[x]<b>Deathrattle:</b> Deal 2 damageto a random enemy minionfor each of your Mechs thatdied this combat.</para>
-			/// <para><b>亡语：</b>在本场战斗中每有一个你的机械死亡，随机对一个敌方随从造成2点伤害。</para>
+			/// <para>[x]<b>Deathrattle:</b> Deal 4 damageto a random enemy minionfor each of your Mechs thatdied this combat.</para>
+			/// <para><b>亡语：</b>在本场战斗中每有一个你的机械死亡，随机对一个敌方随从造成4点伤害。</para>
 			/// </summary>
 			源质松鼠炸弹_TB_BaconShop_HERO_17_Buddy,
 			/// <summary>
 			/// <para>随从 无效的 费用：0 攻击力：8 生命值：8</para>
 			/// <para>Elementium Squirrel Bomb</para>
 			/// <para>源质松鼠炸弹</para>
-			/// <para>[x]<b>Deathrattle:</b> Deal 4 damageto a random enemy minionfor each of your Mechs thatdied this combat.</para>
-			/// <para><b>亡语：</b>在本场战斗中每有一个你的机械死亡，随机对一个敌方随从造成4点伤害。</para>
+			/// <para>[x]<b>Deathrattle:</b> Deal 8 damageto a random enemy minionfor each of your Mechs thatdied this combat.</para>
+			/// <para><b>亡语：</b>在本场战斗中每有一个你的机械死亡，随机对一个敌方随从造成8点伤害。</para>
 			/// </summary>
 			源质松鼠炸弹_TB_BaconShop_HERO_17_Buddy_G,
 			/// <summary>
@@ -210185,16 +210185,16 @@ namespace HREngine.Bots
 			/// <para>随从 中立 费用：0 攻击力：5 生命值：3</para>
 			/// <para>Hunter of Old</para>
 			/// <para>老练的猎人</para>
-			/// <para>At the start of your turn,get your last opponent's Buddy.</para>
-			/// <para>在你的回合开始时，获取一张上一个对手的伙伴。</para>
+			/// <para>At the start of your turn,get your last opponent's <b>Buddy</b>.</para>
+			/// <para>在你的回合开始时，获取一张上一个对手的<b>伙伴</b>。</para>
 			/// </summary>
 			老练的猎人_TB_BaconShop_HERO_50_Buddy,
 			/// <summary>
 			/// <para>随从 中立 费用：0 攻击力：10 生命值：6</para>
 			/// <para>Hunter of Old</para>
 			/// <para>老练的猎人</para>
-			/// <para>At the start of your turn,get 2 of your last opponent's Buddy.</para>
-			/// <para>在你的回合开始时，获取2张上一个对手的伙伴。</para>
+			/// <para>At the start of your turn,get 2 of your last opponent's <b>Buddy</b>.</para>
+			/// <para>在你的回合开始时，获取2张上一个对手的<b>伙伴</b>。</para>
 			/// </summary>
 			老练的猎人_TB_BaconShop_HERO_50_Buddy_G,
 			/// <summary>
@@ -214142,7 +214142,7 @@ namespace HREngine.Bots
 			/// </summary>
 			温顺的巨壳龙_TB_BaconUps_084,
 			/// <summary>
-			/// <para>随从 猎人 费用：0 攻击力：10 生命值：10</para>
+			/// <para>随从 猎人 费用：0 攻击力：12 生命值：12</para>
 			/// <para>Goldrinn, the Great Wolf</para>
 			/// <para>巨狼戈德林</para>
 			/// <para><b>Deathrattle:</b> For the rest of this combat, your Beasts have +{0}/+{1}.</para>
@@ -224826,7 +224826,7 @@ namespace HREngine.Bots
 			/// <para>Broxigar</para>
 			/// <para>布洛克斯加</para>
 			/// <para>[x]<b>Fabled, Charge</b><b>Start of Game:</b> Disappear.Kill all 4 Demons from Argusto reappear in hand.</para>
-			/// <para><b>奇闻冲锋。</b><b>对战开始时：</b>消失。消灭全部4个来自阿古斯的恶魔以重新出现在手牌中。</para>
+			/// <para><b>奇闻冲锋。</b><b>对战开始时：</b>消失。消灭全部4个来自阿古斯的恶魔以重新出现在[x]手牌中。</para>
 			/// </summary>
 			布洛克斯加_TIME_020,
 			/// <summary>
@@ -227753,8 +227753,8 @@ namespace HREngine.Bots
 			/// <para>法术 圣骑士 费用：1</para>
 			/// <para>Dive the Golakka Depths</para>
 			/// <para>潜入葛拉卡</para>
-			/// <para><b>Repeatable Quest:</b> Summon 5 Murlocs.<b>Reward:</b> Murlocs you summon gain +1/+1.</para>
-			/// <para><b>可重复任务：</b>召唤5个鱼人。<b>奖励：</b>你召唤的鱼人获得+1/+1。</para>
+			/// <para><b>Repeatable Quest:</b> Summon 6 Murlocs.<b>Reward:</b> Murlocs you summon gain +1/+1.</para>
+			/// <para><b>可重复任务：</b>召唤6个鱼人。<b>奖励：</b>你召唤的鱼人获得+1/+1。</para>
 			/// </summary>
 			潜入葛拉卡,
 			/// <summary>
@@ -227993,8 +227993,8 @@ namespace HREngine.Bots
 			/// <para>法术 术士 费用：1</para>
 			/// <para>Escape the Underfel</para>
 			/// <para>逃离邪能地窟</para>
-			/// <para><b>Quest:</b> Play 5 <b>Temporary</b> cards. <b>Reward:</b> Underfel Rift.</para>
-			/// <para><b>任务：</b>使用5张<b>临时</b>牌。<b>奖励：</b>邪能地窟裂隙。</para>
+			/// <para><b>Quest:</b> Play 6 <b>Temporary</b> cards. <b>Reward:</b> Underfel Rift.</para>
+			/// <para><b>任务：</b>使用6张<b>临时</b>牌。<b>奖励：</b>邪能地窟裂隙。</para>
 			/// </summary>
 			逃离邪能地窟,
 			/// <summary>
@@ -228006,7 +228006,7 @@ namespace HREngine.Bots
 			/// </summary>
 			邪能地窟裂隙附加效果,
 			/// <summary>
-			/// <para>法术 术士 费用：3</para>
+			/// <para>法术 术士 费用：5</para>
 			/// <para>Underfel Rift</para>
 			/// <para>邪能地窟裂隙</para>
 			/// <para>Open a Rift to the Underfel. Throw a card in to summon 2 random Fel Beasts. <i>(Once per turn.)</i></para>
@@ -228014,7 +228014,7 @@ namespace HREngine.Bots
 			/// </summary>
 			邪能地窟裂隙,
 			/// <summary>
-			/// <para>随从 术士 费用：3 攻击力：0 生命值：1</para>
+			/// <para>随从 术士 费用：5 攻击力：0 生命值：1</para>
 			/// <para>Underfel Rift</para>
 			/// <para>邪能地窟裂隙</para>
 			/// <para>[x]Select the Rift to activate.Throw a card in to summon2 random Fel Beasts.<i>(Once per turn.)</i></para>
@@ -229030,7 +229030,7 @@ namespace HREngine.Bots
 			/// </summary>
 			索利托斯循环新生,
 			/// <summary>
-			/// <para>法术 潜行者 费用：5</para>
+			/// <para>法术 潜行者 费用：6</para>
 			/// <para>Resuscitate</para>
 			/// <para>轮回转生</para>
 			/// <para>Resurrect a 1, 2,and 3-Cost minion.Give them <b>Reborn</b>.</para>
@@ -229854,7 +229854,7 @@ namespace HREngine.Bots
 			/// </summary>
 			拼布,
 			/// <summary>
-			/// <para>法术 猎人 费用：4</para>
+			/// <para>法术 猎人 费用：5</para>
 			/// <para>R.C. Rampage</para>
 			/// <para>遥控狂潮</para>
 			/// <para>Summon six 1/1 Hounds. Any that can't fit give the others +1/+1.</para>
@@ -230577,32 +230577,32 @@ namespace HREngine.Bots
 			/// <para>随从 牧师 费用：5 攻击力：4 生命值：3</para>
 			/// <para>Sandbox Scoundrel</para>
 			/// <para>沙箱恶霸</para>
-			/// <para>[x]<b>Miniaturize</b><b>Battlecry:</b> Your next cardthis turn costs (3) less.</para>
-			/// <para><b>微缩</b><b>战吼：</b>在本回合中，你的下一张牌法力值消耗减少（3）点。</para>
+			/// <para>[x]<b>Miniaturize</b><b>Battlecry:</b> Your next cardthis turn costs (2) less.</para>
+			/// <para><b>微缩</b><b>战吼：</b>在本回合中，你的下一张牌法力值消耗减少（2）点。</para>
 			/// </summary>
 			沙箱恶霸,
 			/// <summary>
 			/// <para>附魔 牧师 费用：0</para>
 			/// <para>On Sale!</para>
 			/// <para>甩卖啦！</para>
-			/// <para>The next card you play this turn costs (3) less.</para>
-			/// <para>在本回合中，你使用的下一张牌法力值消耗减少（3）点。</para>
+			/// <para>The next card you play this turn costs (2) less.</para>
+			/// <para>在本回合中，你使用的下一张牌法力值消耗减少（2）点。</para>
 			/// </summary>
 			甩卖啦,
 			/// <summary>
 			/// <para>附魔 牧师 费用：0</para>
 			/// <para>On Sale reduction!</para>
 			/// <para>甩卖减价！</para>
-			/// <para>Your next card this turn costs (3) less.</para>
-			/// <para>在本回合中，你的下一张牌法力值消耗减少（3）点。</para>
+			/// <para>Your next card this turn costs (2) less.</para>
+			/// <para>在本回合中，你的下一张牌法力值消耗减少（2）点。</para>
 			/// </summary>
 			甩卖减价,
 			/// <summary>
 			/// <para>随从 牧师 费用：1 攻击力：1 生命值：1</para>
 			/// <para>Sandbox Scoundrel</para>
 			/// <para>沙箱恶霸</para>
-			/// <para>[x]<b>Mini</b><b>Battlecry:</b> Your next cardthis turn costs (3) less.</para>
-			/// <para><b>微型</b><b>战吼：</b>在本回合中，你的下一张牌法力值消耗减少（3）点。</para>
+			/// <para>[x]<b>Mini</b><b>Battlecry:</b> Your next cardthis turn costs (2) less.</para>
+			/// <para><b>微型</b><b>战吼：</b>在本回合中，你的下一张牌法力值消耗减少（2）点。</para>
 			/// </summary>
 			沙箱恶霸_TOY_521t1,
 			/// <summary>
@@ -230726,7 +230726,7 @@ namespace HREngine.Bots
 			/// </summary>
 			拷贝机器人,
 			/// <summary>
-			/// <para>法术 战士 费用：5</para>
+			/// <para>法术 战士 费用：6</para>
 			/// <para>Chemical Spill</para>
 			/// <para>化工泄漏</para>
 			/// <para>Summon the highest Cost minionfrom your hand, thendeal $5 damage to it.</para>
@@ -230769,8 +230769,8 @@ namespace HREngine.Bots
 			/// <para>随从 战士 费用：6 攻击力：4 生命值：8</para>
 			/// <para>Testing Dummy</para>
 			/// <para>测试假人</para>
-			/// <para><b>Taunt</b><b>Deathrattle:</b> Deal 8damage randomly split among all enemies.</para>
-			/// <para><b>嘲讽</b>。<b>亡语：</b>造成8点伤害，随机分配到所有敌人身上。</para>
+			/// <para><b>Taunt</b><b>Deathrattle:</b> Deal 8 damage randomly split among all enemy minions.</para>
+			/// <para><b>嘲讽</b>。<b>亡语：</b>造成8点伤害，随机分配到所有敌方随从身上。</para>
 			/// </summary>
 			测试假人,
 			/// <summary>
@@ -231126,7 +231126,7 @@ namespace HREngine.Bots
 			/// </summary>
 			惊人折扣,
 			/// <summary>
-			/// <para>法术 德鲁伊 费用：3</para>
+			/// <para>法术 德鲁伊 费用：4</para>
 			/// <para>Sparkling Phial</para>
 			/// <para>闪光试剂瓶</para>
 			/// <para>[x]Deal $2 damage.Your next card this turncosts that much less.</para>
@@ -251073,8 +251073,8 @@ namespace HREngine.Bots
 			/// <para>武器 牧师 费用：3 攻击力：3 耐久度：0</para>
 			/// <para>Metal Detector</para>
 			/// <para>金属探测器</para>
-			/// <para>After your hero attacks and kills a minion,get a Coin.</para>
-			/// <para>在你的英雄攻击并消灭一个随从后，获取一张幸运币。</para>
+			/// <para>[x]<b>Deathrattle:</b> Get a Coin.</para>
+			/// <para><b>亡语：</b>获取一张幸运币。</para>
 			/// </summary>
 			金属探测器,
 			/// <summary>
@@ -251510,7 +251510,7 @@ namespace HREngine.Bots
 			/// </summary>
 			活力,
 			/// <summary>
-			/// <para>法术 巫妖王 费用：2</para>
+			/// <para>法术 巫妖王 费用：3</para>
 			/// <para>Corpsicle</para>
 			/// <para>甜筒殡淇淋</para>
 			/// <para>Deal $3 damage. Spend 3 <b>Corpses</b> to return this to your handat the end of your turn.</para>
